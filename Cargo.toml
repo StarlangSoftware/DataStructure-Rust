@@ -1,0 +1,11 @@
+[package]
+name = "nlptoolkit-datastructure"
+version = "0.0.1"
+edition = "2024"
+license = "	GPL-3.0-or-later"
+description = "Simple DataStructure Library"
+repository = "https://github.com/StarlangSoftware/DataStructure-Rust"
+
+[dependencies]
+rand = "0.10"
+approx = "0.6.0-rc2"
