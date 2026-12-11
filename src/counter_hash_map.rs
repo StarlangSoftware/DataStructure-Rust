@@ -118,6 +118,10 @@ impl<K> CounterHashMap<K> where K: Hash + Eq + Clone {
         }
     }
 
+    pub fn keys(&self) -> Vec<K> {
+        self.inner.keys().cloned().collect()
+    }
+
     /// The topN method takes an integer N as inout. It creates a Vector result and loops through the
     /// mappings contained in this map and adds each entry to the result Vector. Then sort this Vector
     /// according to their values and returns a Vector which is a sublist of result with N elements.
